@@ -1,4 +1,10 @@
 # burp-scripts
+
+> [!WARNING]
+> **This project is no longer maintained.** The repository is archived and
+> will not receive updates or bug fixes. Feel free to fork it if you still
+> need it.
+
 A collection of scripts for burp backup
 
 # deleteburpclient.sh
